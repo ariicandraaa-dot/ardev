@@ -1,0 +1,18 @@
+{
+  "name": "web-next",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "lottie-react": "^3.1.2",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "rough-notation": "^0.5.1",
+    "three": "^0.188.0",
+    "vanta": "^0.5.24"
+  }
+}

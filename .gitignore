@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+api/vendor/
+
+# Build outputs
+.next/
+.nuxt/
+.output/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+api/.env
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# Film workspace artifacts
+film/node_modules/
+film/captured/
+film/stills/
